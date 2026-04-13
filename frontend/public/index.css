@@ -1,0 +1,51 @@
+iframe[src*="chatbase"] {
+    display: none !important;
+  }
+/* Body text (clean & readable) */
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+    color: #eaeaf0; /* soft white for dark UI */
+  }
+  
+  /* Headings (bold & modern) */
+  h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Main dashboard title */
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+  }
+  
+  /* Section titles */
+  h2 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  /* Card titles */
+  .stat-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  /* Card description text */
+  .stat-card p {
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.85;
+  }
+  /* Subtle glowing heading */
+h1 {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.2);
+  }
+  
+  /* Secondary text */
+  p {
+    color: rgba(255,255,255,0.75);
+  }

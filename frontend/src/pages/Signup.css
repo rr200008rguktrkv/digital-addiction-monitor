@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* MAIN LAYOUT */
+.signup-page {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.signup-left {
+  flex: 1;
+  background: url("https://images.unsplash.com/photo-1518770660439-4636190af475")
+    no-repeat center center/cover;
+  position: relative;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  font-size: 15px;
+  opacity: 0.8;
+  max-width: 400px;
+}
+
+/* RIGHT SIDE */
+.signup-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #1e1e2f, #3a0ca3, #7209b7);
+}
+
+/* CARD */
+.card {
+  width: 100%;
+  max-width: 420px;   /* 🔥 same premium width as login */
+  padding: 40px;
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+
+  text-align: center;
+  color: white;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* TITLE */
+.card h2 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.card input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+/* BUTTON */
+.card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(45deg, #00f5d4, #7209b7);
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  transform: scale(1.05);
+}
+
+/* LOGIN TEXT */
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-text span {
+  color: #00f5d4;
+  cursor: pointer;
+  font-weight: 500;
+}

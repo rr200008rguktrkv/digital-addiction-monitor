@@ -1,0 +1,11 @@
+age,gender,daily_screen_time_hours,social_media_hours,gaming_hours,work_study_hours,sleep_hours,notifications_per_day,app_opens_per_day,weekend_screen_time,academic_work_impact,addicted_label
+22,Female,8,4,2,3,5,120,80,9,Yes,1
+21,Male,5,2,1,5,7,40,30,6,No,0
+23,Female,9,5,3,2,4,150,90,10,Yes,1
+20,Male,3,1,0,6,8,20,15,4,No,0
+24,Female,7,3,1,4,6,80,50,8,Yes,1
+22,Male,4,1,0,7,7,30,20,5,No,0
+25,Female,10,6,4,2,4,200,100,11,Yes,1
+21,Male,2,1,0,8,8,10,10,3,No,0
+23,Female,6,3,2,4,6,70,40,7,Yes,1
+22,Male,5,2,1,5,7,50,30,6,No,0
